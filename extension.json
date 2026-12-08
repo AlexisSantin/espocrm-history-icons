@@ -1,0 +1,11 @@
+{
+    "module": "HistoryIcons",
+    "name": "History Icons",
+    "description": "Puts the quick buttons of the Activities panel on the History panel too: an envelope to archive an email, a calendar to log a meeting, a phone to log a call. Design only: the buttons open the same forms as the History menu, with the same access rights.",
+    "author": "Alexis SANTIN",
+    "bundled": true,
+    "acceptableVersions": [
+        ">=10.0.3"
+    ],
+    "scripts": []
+}
