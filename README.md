@@ -5,9 +5,7 @@
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 ![EspoCRM 10.0.3+](https://img.shields.io/badge/EspoCRM-10.0.3%2B-5c7cfa.svg)
 
-| Before | After |
-|---|---|
-| ![History panel without buttons](docs/screenshots/history-before.png) | ![History panel with the envelope, calendar and phone buttons](docs/screenshots/history.png) |
+![Before and after: without the extension, the History panel only has its ⋯ menu; with it, History has the same envelope, calendar and phone buttons as Activities](docs/screenshots/before-after.png)
 
 ## What it does
 
