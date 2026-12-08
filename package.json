@@ -1,6 +1,6 @@
 {
   "name": "espocrm-ext-history-icons",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "History Icons: the envelope, calendar and phone buttons of the Activities panel, on EspoCRM's History panel.",
   "scripts": {
     "copy": "node build --copy",
@@ -19,6 +19,6 @@
   },
   "engines": {
     "npm": ">=8",
-    "node": ">=18"
+    "node": ">=20"
   }
 }

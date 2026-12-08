@@ -47,6 +47,10 @@ class HistoryIconsPanelView extends HistoryPanelView {
      * gets no button, and the `activitiesCreateButtonMaxCount` setting (3 by default, 0 for
      * none) caps the number of buttons, so both panels always show the same set.
      *
+     * Like the Activities panel's compose button, the envelope always takes the first place,
+     * even for users who cannot create emails: the panels container hides it from them
+     * (`acl`, `aclScope`), and the slot still counts toward the limit.
+     *
      * @private
      */
     setupIconButtons() {
@@ -58,7 +62,7 @@ class HistoryIconsPanelView extends HistoryPanelView {
 
         const archiveEmail = this.actionList.find(item => item && item.action === 'archiveEmail');
 
-        if (archiveEmail && this.getAcl().checkScope('Email', 'create')) {
+        if (archiveEmail) {
             this.addIconButton({
                 action: 'archiveEmail',
                 title: archiveEmail.label,
