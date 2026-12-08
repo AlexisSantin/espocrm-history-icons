@@ -41,6 +41,8 @@ Requirements: EspoCRM 10.0.3 or later. There is nothing to set up. Uninstalling 
 
 ## Development
 
+Requires Node.js 20 or later.
+
 ```bash
 npm install
 npm run sync         # copy src/ into the EspoCRM instance in ../site
