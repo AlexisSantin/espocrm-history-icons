@@ -1,0 +1,7 @@
+{
+    "panels": {
+        "history": {
+            "view": "history-icons:views/record/panels/history"
+        }
+    }
+}
