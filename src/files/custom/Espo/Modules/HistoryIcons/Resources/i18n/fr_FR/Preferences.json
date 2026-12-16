@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "historyIconsVisible": "Afficher les boutons rapides sur le panneau Historique"
+    },
+    "tooltips": {
+        "historyIconsVisible": "Les boutons enveloppe, calendrier et téléphone du panneau Activités s'affichent aussi en haut du panneau Historique. Tant que vous ne le changez pas, ce réglage suit celui de l'administrateur."
+    }
+}

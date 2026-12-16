@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "History Icons": "History Icons"
+    },
+    "descriptions": {
+        "historyIcons": "Activer ou désactiver les boutons rapides du panneau Historique, régler leur valeur par défaut et choisir si les utilisateurs peuvent la changer."
+    },
+    "keywords": {
+        "historyIcons": "history icons,historique,activités,boutons,préférences"
+    }
+}

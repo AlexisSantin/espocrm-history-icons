@@ -1,0 +1,26 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "historyIconsEnabled"
+                },
+                false
+            ]
+        ]
+    },
+    {
+        "name": "historyIconsOptions",
+        "label": "History Icons options",
+        "rows": [
+            [
+                {
+                    "name": "historyIconsVisible"
+                },
+                {
+                    "name": "historyIconsVisibleUserEditable"
+                }
+            ]
+        ]
+    }
+]

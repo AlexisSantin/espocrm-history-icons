@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "History Icons options": "Options"
+    },
+    "fields": {
+        "historyIconsEnabled": "Activer History Icons",
+        "historyIconsVisible": "Afficher les boutons rapides sur le panneau Historique",
+        "historyIconsVisibleUserEditable": "Modifiable par les utilisateurs"
+    },
+    "tooltips": {
+        "historyIconsEnabled": "Désactivé, le panneau Historique est celui d'EspoCRM pour tout le monde (son menu seulement), et l'option de History Icons disparaît des Préférences des utilisateurs.",
+        "historyIconsVisible": "Les boutons enveloppe, calendrier et téléphone du panneau Activités s'affichent aussi en haut du panneau Historique. Cette valeur s'applique à chaque utilisateur qui n'en a pas choisi une autre.",
+        "historyIconsVisibleUserEditable": "Affiche l'option dans les Préférences de chaque utilisateur (Interface utilisateur). Un utilisateur qui n'a rien choisi suit votre valeur, même quand vous la changez. Décoché, votre valeur s'applique à tout le monde."
+    }
+}

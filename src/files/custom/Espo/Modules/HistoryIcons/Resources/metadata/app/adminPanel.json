@@ -1,0 +1,14 @@
+{
+    "customization": {
+        "itemList": [
+            "__APPEND__",
+            {
+                "url": "#Admin/historyIcons",
+                "label": "History Icons",
+                "iconClass": "fas fa-history",
+                "description": "historyIcons",
+                "recordView": "history-icons:views/admin/settings"
+            }
+        ]
+    }
+}

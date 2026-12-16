@@ -25,6 +25,28 @@ The rules are the ones the Activities panel uses, so both panels always show the
 - The `activitiesCreateButtonMaxCount` setting in `data/config.php` caps the number of buttons on both panels (3 by default, `0` for none).
 - It works on every entity that has a History panel: Accounts, Contacts, Leads, Opportunities, Cases, and custom entities.
 
+## Settings
+
+**Administration → Customization → History Icons** turns History Icons on or off and sets its option for everyone. **Users can change it** decides whether users may choose for themselves.
+
+| Option | Default | Users can change it |
+| --- | --- | --- |
+| Show the quick buttons on the History panel | On | Yes |
+
+- **Each user, if allowed.** The option shows in their **Preferences → User Interface**. A user who has not chosen follows the administrator's value, even after the administrator changes it; only a different choice is kept.
+- **Not allowed: the same for everyone.** When **Users can change it** is unticked, the option leaves the Preferences and the administrator's value applies to everyone, whatever they had chosen before.
+- **History Icons off, or buttons hidden.** The History panel is EspoCRM's own: its "…" menu only.
+
+The settings are stored under these configuration keys:
+
+| Setting | Key | Default |
+| --- | --- | --- |
+| Enable History Icons | `historyIconsEnabled` | `true` |
+| Show the quick buttons on the History panel | `historyIconsVisible` | `true` |
+| Users can change it | `historyIconsVisibleUserEditable` | `true` |
+
+Upgrading from 0.1 changes nothing for users: the buttons still show. Uninstalling removes these settings; the users' own choices stay and apply again after a reinstallation.
+
 ## Access rights
 
 A button is only shown to users who can create that kind of record. A user who cannot create calls gets no phone, exactly as on the Activities panel.
@@ -35,7 +57,7 @@ A button is only shown to users who can create that kind of record. A user who c
 2. In EspoCRM, go to **Administration → Extensions**, upload the file and click **Install**.
 3. Reload the page in your browser.
 
-Requirements: EspoCRM 10.0.3 or later. There is nothing to set up. Uninstalling the extension gives you back the native panel.
+Requirements: EspoCRM 10.0.3 or later. There is nothing to set up: the buttons show for everyone until you change the [settings](#settings). Uninstalling the extension gives you back the native panel.
 
 ## Development
 
@@ -46,6 +68,7 @@ npm install
 npm run sync         # copy src/ into the EspoCRM instance in ../site
 npm run clear-cache
 npm run extension    # build build/history-icons-x.y.z.zip
+npm test             # unit tests of the settings and the Preferences layout
 ```
 
 ## License

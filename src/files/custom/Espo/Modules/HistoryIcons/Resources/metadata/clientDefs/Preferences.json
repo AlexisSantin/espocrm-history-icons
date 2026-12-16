@@ -1,0 +1,8 @@
+{
+    "viewSetupHandlers": {
+        "record/edit": [
+            "__APPEND__",
+            "history-icons:handlers/preferences-edit"
+        ]
+    }
+}

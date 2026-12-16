@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "History Icons options": "Options"
+    },
+    "fields": {
+        "historyIconsEnabled": "Enable History Icons",
+        "historyIconsVisible": "Show the quick buttons on the History panel",
+        "historyIconsVisibleUserEditable": "Users can change it"
+    },
+    "tooltips": {
+        "historyIconsEnabled": "When off, the History panel is as in EspoCRM for everyone (its menu only), and the History Icons option leaves the users' Preferences.",
+        "historyIconsVisible": "The envelope, calendar and phone buttons of the Activities panel also show in the header of the History panel. This value applies to every user who has not chosen another one.",
+        "historyIconsVisibleUserEditable": "Shows the option in each user's Preferences (User Interface). A user who has not chosen follows your value, even after you change it. When unticked, your value applies to everyone."
+    }
+}

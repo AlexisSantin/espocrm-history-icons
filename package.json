@@ -1,6 +1,6 @@
 {
   "name": "espocrm-ext-history-icons",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "History Icons: the envelope, calendar and phone buttons of the Activities panel, on EspoCRM's History panel.",
   "scripts": {
     "copy": "node build --copy",
@@ -8,7 +8,8 @@
     "extension": "node build --extension",
     "clear-cache": "docker compose -f ../compose.yaml exec -T web php clear_cache.php",
     "rebuild": "node build --rebuild",
-    "all": "node build --all"
+    "all": "node build --all",
+    "test": "node --test tests/*.test.js"
   },
   "type": "module",
   "author": "Alexis SANTIN",

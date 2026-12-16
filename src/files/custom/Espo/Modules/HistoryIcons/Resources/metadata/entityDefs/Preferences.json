@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "historyIconsVisible": {
+            "type": "bool",
+            "view": "history-icons:views/preferences/fields/bool-option",
+            "tooltip": true
+        }
+    }
+}

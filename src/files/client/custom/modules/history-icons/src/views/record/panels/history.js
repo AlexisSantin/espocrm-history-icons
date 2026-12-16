@@ -20,6 +20,7 @@
  ************************************************************************/
 
 import HistoryPanelView from 'crm:views/record/panels/history';
+import {isShown} from 'history-icons:helpers/options';
 
 /**
  * The native History panel, with the icon buttons the Activities panel shows in its header:
@@ -28,6 +29,9 @@ import HistoryPanelView from 'crm:views/record/panels/history';
  *
  * The buttons only repeat items of the panel's own menu, which stays unchanged, so they open
  * the same forms with the same rights.
+ *
+ * Without the buttons (History Icons off, or the buttons hidden for the user), the panel is
+ * EspoCRM's own.
  */
 class HistoryIconsPanelView extends HistoryPanelView {
 
@@ -35,6 +39,10 @@ class HistoryIconsPanelView extends HistoryPanelView {
         super.setupActionList();
 
         try {
+            if (!isShown(this.getConfig(), this.getPreferences())) {
+                return;
+            }
+
             this.setupIconButtons();
         } catch (e) {
             // The native panel keeps working, menu included.

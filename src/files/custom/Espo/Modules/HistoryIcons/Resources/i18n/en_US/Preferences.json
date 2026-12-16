@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "historyIconsVisible": "Show the quick buttons on the History panel"
+    },
+    "tooltips": {
+        "historyIconsVisible": "The envelope, calendar and phone buttons of the Activities panel also show in the header of the History panel. Until you change it, this follows the administrator's setting."
+    }
+}

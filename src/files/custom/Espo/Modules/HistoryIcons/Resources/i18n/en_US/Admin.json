@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "History Icons": "History Icons"
+    },
+    "descriptions": {
+        "historyIcons": "Turn the quick buttons of the History panel on or off, set their default and choose whether users can change it."
+    },
+    "keywords": {
+        "historyIcons": "history icons,history,activities,buttons,preferences"
+    }
+}

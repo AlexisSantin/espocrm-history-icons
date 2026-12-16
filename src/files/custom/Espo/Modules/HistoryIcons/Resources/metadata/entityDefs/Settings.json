@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "historyIconsEnabled": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        },
+        "historyIconsVisible": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        },
+        "historyIconsVisibleUserEditable": {
+            "type": "bool",
+            "default": true,
+            "tooltip": true
+        }
+    }
+}
